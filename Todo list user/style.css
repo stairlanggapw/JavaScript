@@ -1,0 +1,57 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: yellow;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.biodata {
+    margin: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-group input[type="name"],
+.form-group input[type="nik"],
+.form-group input[type="phone"],
+.form-group input[type="place"],
+.form-group select {
+    padding: 11px 14px;
+    border: none;
+    border-bottom: 1px solid #333;
+    outline: none;
+}
+
+.form-group select {
+    width: 195px
+}
+
+.biodata button {
+    padding: 11px 14px;
+    width: 195px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #1f068b;
+    transition: 0.3s ease;
+}
+
+.biodata button:hover {
+    background: #3c1acf;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);   
+}
